@@ -548,3 +548,63 @@ The following validation and error-handling tests were executed successfully:
 3. DELETE: Invalid ID, non-existent student, and successful deletion.
 
 **Backend milestone status:** Student CRUD operations, basic validation, and error handling have been implemented and tested.
+
+## 15. Backend Final Verification
+
+The Student Management System backend was tested after completing the CRUD API implementation.
+
+### 15.1 Server and Database Verification
+
+| Component | Verification Result |
+|---|---|
+| Node.js server | Started successfully on port 5000 |
+| Express application | Responding to HTTP requests |
+| MongoDB connection | Connected successfully |
+| Database | `student_db` |
+
+### 15.2 CRUD API Verification
+
+The following operations were tested successfully:
+
+| HTTP Method | Endpoint | Operation | Result |
+|---|---|---|---|
+| GET | `/` | Check API availability | Passed |
+| GET | `/api/students` | Retrieve all students | Passed |
+| GET | `/api/students/:id` | Retrieve student by ID | Passed |
+| POST | `/api/students` | Add a student | Passed |
+| PUT | `/api/students/:id` | Update student details | Passed |
+| DELETE | `/api/students/:id` | Delete a student | Passed |
+
+### 15.3 Validation and Error Handling Verification
+
+The following test cases were also verified:
+
+1. Missing required fields – HTTP 400.
+2. Duplicate roll number – HTTP 409.
+3. Invalid year value – HTTP 400.
+4. Invalid student ID – HTTP 400.
+5. Valid but nonexistent student ID – HTTP 404.
+6. Update containing only unauthorized fields – HTTP 400.
+7. Successful student creation – HTTP 201.
+8. Successful student update – HTTP 200.
+9. Successful student deletion – HTTP 200.
+10. Retrieving a deleted student – HTTP 404.
+
+All the above tests passed.
+
+### 15.4 Final Backend Status
+
+The backend implementation and verification are complete for the current project scope.
+
+Completed components:
+
+- Node.js and Express server
+- MongoDB database connection using Mongoose
+- Student schema and model
+- REST API routes
+- Complete CRUD operations
+- Input validation
+- Error handling
+- API testing using curl
+
+**Next Development Milestone:** React frontend development using Vite, followed by integration with the Student Management backend.
