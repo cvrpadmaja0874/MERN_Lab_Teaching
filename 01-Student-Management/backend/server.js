@@ -1,8 +1,10 @@
 const express = require("express");
 const connectDB = require("./config/db");
+const cors = require("cors");
 
 const app = express();
 const PORT = 5000;
+app.use(cors());
 
 // Middleware
 app.use(express.json());
